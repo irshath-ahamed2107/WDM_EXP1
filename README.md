@@ -1,5 +1,6 @@
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
-### DATE: 
+### REGISTER NUMBER: 212224110025
+### NAME : IRSHATH AHAMED N
 ### AIM: 
   To Create Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform preprocessing
 ### PROCEDURE: 
@@ -54,7 +55,13 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+Employee Data
 
+<img width="1453" height="866" alt="image" src="https://github.com/user-attachments/assets/6ca59b39-962d-4f61-99e3-b090ed8baa5d" />
+
+Weather Data
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/17d3dc02-8630-432c-98a3-8a2cd7a5983c" />
 
 ### PREPROCESSING
 ### Procedure:
@@ -76,6 +83,8 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1234" height="746" alt="image" src="https://github.com/user-attachments/assets/674c2124-ff55-4339-8093-580b51281dd6" />
+
 ### 2) Remove -> Pre-Processing Technique:
 
 1) Start -> Programs -> Weka-3-4 -> Weka-3-4
@@ -92,6 +101,8 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1228" height="738" alt="image" src="https://github.com/user-attachments/assets/aae863e2-9bec-4b50-a9e9-ad9c6053c5bf" />
+
 ### Normalize -> Pre-Processing Technique:
 
 1) Start -> Programs -> Weka-3-4 -> Weka-3-4
@@ -107,5 +118,8 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table with normalized values on Weka.
 
 ### OUTPUT:
+
+<img width="1234" height="736" alt="image" src="https://github.com/user-attachments/assets/01128606-f9b5-4c36-bf2b-49a0dce3f0f2" />
+
 ### RESULT: 
   Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
